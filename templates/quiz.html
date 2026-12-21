@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#eff5f8"><link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <title>Lesson check-in - SmartClass VR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='smartclass.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='light-theme.css') }}">
+<link rel="stylesheet" href="/static/product-upgrade.css"></head>
+<body class="quiz-page" data-lesson-id="{{ lesson_id }}">
+  <header class="site-header quiz-header"><a class="brand brand-compact" href="/"><span class="brand-mark">S</span><span>SMARTCLASS<span class="brand-vr"> VR</span></span></a><div class="quiz-header-label"><span class="pulse-dot"></span> MODEL MASTERY</div><a class="top-exit" id="quiz-header-back" href="/classroom">Back to model <span>×</span></a></header>
+  <main class="quiz-main">
+    <a href="/classroom" id="quiz-classroom-link" class="back-link">← <span>Human heart anatomy</span></a>
+    <section id="quiz-card" class="quiz-card">
+      <div class="quiz-topline"><span class="eyebrow-small">MODEL-BASED REASONING</span><button id="regenerate-quiz" class="quiz-source-button" type="button">✳ <span>Generate another deep set</span></button></div>
+      <div class="quiz-progress-row"><span id="quiz-progress-text">QUESTION 1 OF 5</span><span id="quiz-source-label">Loading questions…</span></div>
+      <div class="quiz-progress-track"><span id="quiz-progress-fill"></span></div>
+      <div id="quiz-content" class="quiz-content"><div class="loading-row">Preparing your questions…</div></div>
+      <div id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></div>
+      <div class="quiz-actions" id="quiz-actions"><button class="button button-quiet" id="quiz-exit" type="button">Exit quiz</button><button class="button button-primary" id="quiz-next" type="button" disabled>Check answer <span>→</span></button></div>
+      <div class="quiz-footnote"><span>✳</span> Questions attempted, correct answers, score and learning time are saved in My Progress.</div>
+    </section>
+    <div class="quiz-side-note"><span>01</span><i></i><span>EXPLORE</span><i></i><span class="is-current">02</span><i></i><span>UNDERSTAND</span><i></i><span>03</span><i></i><span>GROW</span></div>
+  </main>
+  <script src="{{ url_for('static', filename='quiz.js') }}"></script>
+</body>
+</html>

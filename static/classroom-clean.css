@@ -1,0 +1,255 @@
+/* Clean classroom: one model, one floating explanation. */
+.classroom-page .lesson-utilities,
+.classroom-page .insight-rail {
+  display: none !important;
+}
+
+.classroom-page .classroom-layout,
+.classroom-page .immersive-focus .classroom-layout {
+  grid-template-columns: 245px minmax(0, 1fr) !important;
+  grid-template-areas: "lesson world" !important;
+}
+
+.classroom-page .lesson-rail > .lesson-intro {
+  display: block !important;
+  color: #34586b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.classroom-page .world-panel {
+  min-width: 0;
+}
+
+.model-assembly-tools {
+  position: absolute;
+  z-index: 9;
+  top: 64px;
+  left: 18px;
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  max-width: min(330px, calc(100% - 36px));
+}
+
+.model-assembly-tools .reassemble-button {
+  position: relative;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 18px 10px 46px;
+  border: 1px solid #70adba;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f9ffffee, #dff1f4ee);
+  color: #164e63;
+  box-shadow: 0 12px 30px #244c5d24, 0 1px 0 #fff inset;
+  backdrop-filter: blur(14px);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.model-assembly-tools .reassemble-button::before {
+  content: "↗";
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: -4px 0 0 -36px;
+  border-radius: 50%;
+  background: #14788e;
+  color: #fff;
+  transition: transform .35s ease;
+}
+
+.model-assembly-tools .reassemble-button[aria-pressed="true"] {
+  border-color: #176f82;
+  background: linear-gradient(135deg, #146f84, #2395a8);
+  color: #fff;
+}
+
+.model-assembly-tools .reassemble-button[aria-pressed="true"]::before {
+  content: "↙";
+  background: #fff;
+  color: #146f84;
+  transform: rotate(180deg);
+}
+
+.model-assembly-tools .feature-note {
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid #a5cad2;
+  border-radius: 12px 12px 12px 4px;
+  background: #f9ffffed;
+  color: #31576a;
+  box-shadow: 0 9px 24px #244c5d1d;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.part-sticky-note {
+  width: min(370px, calc(100% - 30px));
+  max-height: min(540px, calc(100% - 145px));
+  overflow: auto;
+  padding: 24px 25px 21px 29px;
+  border-radius: 44px 44px 44px 14px;
+  box-shadow: 0 22px 54px #173f5538, 0 2px 0 #fff inset;
+  scrollbar-width: thin;
+  scrollbar-color: #77b8c3 transparent;
+}
+
+.part-sticky-note h3 {
+  margin: 7px 30px 10px 0;
+  color: #12394d;
+  font-size: 23px;
+}
+
+.part-sticky-note > p {
+  color: #234c60 !important;
+  font-size: 16px !important;
+  line-height: 1.55 !important;
+}
+
+.part-sticky-note .part-sticky-section {
+  margin-top: 12px;
+  padding: 11px 13px;
+  border: 1px solid #aad2d8;
+  border-radius: 16px 16px 16px 5px;
+  background: #ffffffc9;
+}
+
+.part-sticky-note .part-sticky-section strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #157084;
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+
+.part-sticky-note .part-sticky-section p {
+  margin: 0 !important;
+  color: #294f61 !important;
+  font-size: 14px !important;
+  line-height: 1.48 !important;
+}
+
+.part-sticky-note .part-sticky-analogy {
+  background: #fff8d9d6;
+  border-color: #dfcb75;
+}
+
+.part-sticky-note .part-sticky-depth {
+  border-color: #8fbacb;
+  background: linear-gradient(145deg,#f5f1ff,#e7f2fb);
+}
+.part-sticky-note .part-sticky-depth strong { color:#65559a; }
+
+.part-sticky-note #part-sticky-flow {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 13px 13px 13px 4px;
+  background: #d4ecf0;
+  color: #165b70;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.part-sticky-note #anatomy-inspector.sticky-layer-controls {
+  margin: 14px 0 0;
+  padding: 11px 0 0;
+  border: 0;
+  border-top: 1px dashed #76b4c0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.part-sticky-note .sticky-layer-controls > span {
+  display: block;
+  margin-bottom: 8px;
+  color: #25768a;
+}
+
+.part-sticky-note .anatomy-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.part-sticky-note .anatomy-buttons button {
+  position: static;
+  width: auto;
+  height: auto;
+  min-height: 40px;
+  padding: 7px 5px;
+  border: 1px solid #78b3c0;
+  border-radius: 12px;
+  background: #f8ffff;
+  color: #145a70;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.part-sticky-note .anatomy-buttons button[aria-pressed="true"] {
+  border-color: #146f84;
+  background: #146f84;
+  color: #fff;
+  box-shadow: 0 7px 15px #12677b2b;
+}
+
+.part-sticky-note .anatomy-journeys,
+.part-sticky-note #anatomy-key {
+  display: none !important;
+}
+
+.part-sticky-note.trace-part-note {
+  width: min(370px, calc(100% - 28px));
+  max-height: min(540px, calc(100% - 145px));
+  padding: 24px 25px 21px 29px;
+  border-color: #2d9caf;
+  background: linear-gradient(145deg, #fbfffff5, #d8f2f3f5);
+  box-shadow: 0 18px 42px #164a6035, 0 0 0 5px #56c0ce18;
+}
+
+.part-sticky-note.trace-part-note h3 { font-size: 23px; }
+.part-sticky-note.trace-part-note > p { font-size: 16px !important; line-height: 1.55 !important; }
+.part-callout-line.is-tracing {
+  height: 4px;
+  background: linear-gradient(90deg, #0e7d98, #49d5e5, #0e7d98);
+  background-size: 200% 100%;
+  box-shadow: 0 0 0 1px #fff, 0 0 16px #27bfd4aa;
+  animation: trace-line-flow 1s linear infinite;
+}
+
+@keyframes trace-line-flow { to { background-position: -200% 0; } }
+
+@media (max-width: 1000px) {
+  .classroom-page .classroom-layout,
+  .classroom-page .immersive-focus .classroom-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "world" !important;
+  }
+  .classroom-page .lesson-rail { display: none !important; }
+}
+
+@media (max-width: 700px) {
+  .classroom-page .classroom-layout,
+  .classroom-page .immersive-focus .classroom-layout { display: flex !important; }
+  .part-sticky-note {
+    width: min(330px, calc(100% - 24px));
+    max-height: calc(100% - 120px);
+    padding: 20px 19px 17px 23px;
+  }
+  .model-assembly-tools { top: 58px; left: 12px; }
+  .model-assembly-tools .reassemble-button { min-height: 40px; padding: 8px 14px 8px 42px; font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .part-sticky-note.note-pop { animation: clean-note-pop .38s cubic-bezier(.2,1.3,.35,1) both; }
+  @keyframes clean-note-pop {
+    from { opacity: 0; transform: translateY(15px) scale(.92) rotate(-2deg); }
+    to { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
+  }
+}

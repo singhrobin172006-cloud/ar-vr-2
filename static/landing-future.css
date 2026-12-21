@@ -1,0 +1,22 @@
+.landing-page main { position:relative; isolation:isolate; }
+.ambient-grid { position:absolute; z-index:-1; inset:0; pointer-events:none; overflow:hidden; background-image:linear-gradient(#26738e08 1px,transparent 1px),linear-gradient(90deg,#26738e08 1px,transparent 1px); background-size:58px 58px; mask-image:linear-gradient(transparent,#000 30%,transparent); }
+.ambient-grid::before { content:""; position:absolute; width:700px; height:700px; top:30px; left:50%; background:radial-gradient(circle,#74dcd84d,transparent 65%); animation:ambient-drift 18s ease-in-out infinite alternate; }
+.hero-copy h1 span { background:linear-gradient(100deg,#0e7e8e,#5265b4,#0e7e8e); background-size:200%; background-clip:text; -webkit-background-clip:text; color:transparent; animation:spectrum 9s linear infinite; }
+.hero-stage { background:radial-gradient(ellipse at 50% 43%,#ffffff 0%,#e4f1f6 57%,#dce7f4 100%); border:1px solid #c4dce8; }
+.hero-stage::before { content:""; position:absolute; inset:15px; border:1px solid #5c9db223; border-radius:26px; pointer-events:none; }
+.stage-label { top:26px; font-size:10px; display:flex; align-items:center; gap:7px; }
+.stage-label i { width:6px; height:6px; border-radius:50%; background:#16958f; box-shadow:0 0 0 4px #16958f16; }
+#motion-toggle { position:absolute; top:47px; left:24px; background:#ffffffc9; border:1px solid #b7ceda; border-radius:8px; padding:7px 11px; color:#315d73; font:600 12px var(--font-body); cursor:pointer; z-index:3; }
+.scan-line { pointer-events:none; position:absolute; top:20%; left:12%; width:76%; height:1px; background:linear-gradient(90deg,transparent,#3cb0c780,transparent); box-shadow:0 5px 18px #59c6c54a; animation:scan 7s ease-in-out infinite alternate; }
+.orbit-tag { position:absolute; pointer-events:none; font:700 10px var(--font-body); letter-spacing:.1em; color:#38738b; padding:8px 10px; border:1px solid #a9c5d2; border-radius:7px; background:#ffffffd9; animation:card-float 6s ease-in-out infinite; }
+.tag-one { top:29%; left:6%; }.tag-two { top:47%; right:4%; animation-delay:-2s; }.tag-three { bottom:25%; left:8%; animation-delay:-4s; }
+.discovery-path { max-width:1440px; margin:0 auto 60px; padding:0 5%; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.discovery-path a { display:flex; align-items:center; gap:14px; padding:20px; border:1px solid #c5dbe5; border-radius:18px; background:linear-gradient(120deg,#ffffffed,#ebf4f9cd); box-shadow:0 8px 30px #40798c09; color:#24485f; transition:transform .25s,box-shadow .25s; }
+.discovery-path a:hover { transform:translateY(-5px); box-shadow:0 16px 30px #40798c18; }
+.discovery-path b { font:800 32px var(--font-display); color:#278797; }.discovery-path span { font-size:15px; font-weight:700; }.discovery-path small { display:block; font-size:12px; line-height:1.6; font-weight:400; color:#56758a; margin-top:5px; }.discovery-path em { margin-left:auto; font-size:12px; font-style:normal; white-space:nowrap; color:#38728e; }
+.landing-subject-grid a { position:relative; overflow:hidden; }.landing-subject-grid a::after { content:""; position:absolute; width:50px; height:150%; top:-25%; background:linear-gradient(90deg,transparent,#ffffffb0,transparent); transform:skewX(-20deg); left:-60px; animation:card-glint 12s ease-in-out infinite; }.landing-subject-grid a:nth-child(2)::after{animation-delay:1s}.landing-subject-grid a:nth-child(3)::after{animation-delay:2s}.landing-subject-grid a:nth-child(4)::after{animation-delay:3s}.landing-subject-grid a:nth-child(5)::after{animation-delay:4s}
+.motion-paused *, .motion-paused *::before,.motion-paused *::after { animation-play-state:paused!important; }
+@keyframes ambient-drift { to { transform:translate(-35%,160px) scale(1.3); } }@keyframes spectrum { to { background-position:200%; } }@keyframes scan { to { top:72%; } }@keyframes card-glint { 0%,65%{left:-60px}85%,100%{left:120%} }
+@media(max-width:1100px){.discovery-path em{display:none}.discovery-path a{padding:16px}.orbit-tag{font-size:9px}}
+@media(max-width:650px){.discovery-path{grid-template-columns:1fr;margin-bottom:35px}.discovery-path em{display:block}.hero-stage{height:440px}.stage-card{left:16px;right:16px}.tag-two{right:3%}.hero-copy h1{font-size:46px}.landing-subject-grid{gap:10px}.landing-subject-grid a{padding:18px}}
+@media(prefers-reduced-motion:reduce){.landing-page *,.landing-page *::before,.landing-page *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

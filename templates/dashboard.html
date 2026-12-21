@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#eff5f8"><link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <title>Learning library — SmartClass VR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='smartclass.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='light-theme.css') }}">
+<link rel="stylesheet" href="/static/learning-refresh.css">
+<link rel="stylesheet" href="/static/product-upgrade.css"></head>
+<body class="dashboard-page">
+  <header class="site-header dashboard-header"><a class="brand brand-compact" href="/"><span class="brand-mark">S</span><span>SMARTCLASS<span class="brand-vr"> VR</span></span></a><nav class="site-nav"><a href="/chemistry-atlas">Chemistry atlas</a><a href="/periodic-table">Periodic table</a><a href="/physics-atlas">Physics atlas</a><a href="/progress">My progress</a><a class="nav-cta" href="/">Back to home <span>↗</span></a></nav></header>
+  <main class="dashboard-main">
+    <section class="learning-welcome"><div><span class="eyebrow-small">YOUR DISCOVERY SPACE</span><h1>Small questions.<br>Big discoveries.</h1><p>Explore a model, test an idea, and explain it in your own words. Choose how you want to learn today.</p></div><article class="continue-card"><span class="eyebrow-small">YOUR NEXT DISCOVERY</span><div id="recommended-category" class="rec-category">BIOLOGY</div><h2 id="recommended-title">Human heart anatomy</h2><p id="recommended-copy">See how blood moves through the heart.</p><a id="recommended-link" href="/classroom" class="button button-primary">Explore this lesson →</a></article></section>
+    <nav class="learning-actions" aria-label="Choose a learning activity"><a class="learning-action" href="#library"><span class="action-icon">◇</span><span><strong>Explore a 3D model</strong><small>Pick your class and subject.</small></span><span>↗</span></a><a class="learning-action" href="/lab"><span class="action-icon">⚗</span><span><strong>Try an experiment</strong><small>Change something. See what happens.</small></span><span>↗</span></a><a class="learning-action" href="/studio?type=assembly"><span class="action-icon">⚙</span><span><strong>Take a 3D practical</strong><small>Identify, assemble and explain.</small></span><span>↗</span></a></nav>
+    <section class="subject-progress-card lesson-catalog" id="library">
+      <div class="section-head"><div><span class="eyebrow-small">EXPLORE SUBJECTS</span><h2>ICSE learning library</h2></div><span class="subject-count" id="attempt-count">0 quiz attempts</span></div>
+      <p class="catalog-intro">Choose the class and subject first. Topics repeated across Classes 8–10 appear once as a Common Topic, then open at foundation, applied or exam depth for the selected class.</p>
+      <div class="subject-path" id="subject-path" aria-label="Choose a subject"></div>
+      <section class="common-topic-shelf" id="common-topic-shelf" aria-labelledby="common-topic-title" hidden><div><span class="eyebrow-small">ONE MODEL · THREE DEPTH LEVELS</span><h3 id="common-topic-title">Common topics for Classes 8–10</h3><p>These concepts exist only here. Change the Class selector to change explanation depth—not to create another copy of the model.</p></div><div class="course-grid common-topic-grid" id="common-topic-grid"></div></section>
+      <div class="catalog-controls" role="search" aria-label="Search and filter lessons">
+        <label>Search topics<input id="catalog-search" type="search" placeholder="Try lungs, light or bonding" autocomplete="off"></label>
+        <label>Class<select id="catalog-grade"><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option></select></label>
+        <label>Subject<select id="catalog-subject"><option value="">All subjects</option></select></label>
+        <label>Chapter<select id="catalog-chapter"><option value="">All chapters</option></select></label>
+      </div>
+      <div class="course-grid" id="course-grid" aria-live="polite"><p class="loading-row">Loading curriculum...</p></div>
+      <p id="catalog-empty" class="empty-activity" hidden>No lessons match those filters. Try another topic or subject.</p>
+      <p class="demo-note">The active library focuses on Biology, Chemistry and Physics for Classes 8–10. These are visual study supports, not an official CISCE publication. Cards distinguish licensed source assets from simplified teaching simulations.</p>
+    </section>
+    <section class="learning-labs"><span class="eyebrow-small">FLAGSHIP DISCOVERY HUBS</span><h2>Go deeper into Chemistry and Physics</h2><p>Move between particle-level chemistry, all 118 elements and animated physical laws.</p><div class="learning-actions"><a class="learning-action" href="/chemistry-atlas"><strong>Chemistry Matter Atlas →</strong></a><a class="learning-action" href="/periodic-table"><strong>Periodic Explorer →</strong></a><a class="learning-action" href="/physics-atlas"><strong>Physics Phenomena Atlas →</strong></a></div></section>
+
+  </main>
+  <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

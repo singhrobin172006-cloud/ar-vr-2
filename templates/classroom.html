@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff5f8">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <title>Human Heart Anatomy — SmartClass VR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='smartclass.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='classroom-activities.css') }}">
+  <script type="importmap">{"imports":{"three":"/static/vendor/three/build/three.module.min.js"}}</script>
+<link rel="stylesheet" href="{{ url_for('static', filename='light-theme.css') }}">
+<link rel="stylesheet" href="/static/learning-refresh.css">
+<link rel="stylesheet" href="/static/product-upgrade.css"><link rel="stylesheet" href="/static/classroom-assessment.css"><link rel="stylesheet" href="/static/classroom-clean.css"></head>
+<body class="classroom-page" data-lesson-id="{{ lesson_id }}">
+  <main class="classroom-shell">
+    <header class="classroom-topbar">
+      <div class="classroom-brand-row"><a class="brand brand-compact" href="/" aria-label="Back to SmartClass home"><span class="brand-mark">S</span><span>SMARTCLASS<span class="brand-vr"> VR</span></span></a><span class="crumb">/</span><span class="crumb-current">Virtual classroom</span></div>
+      <div class="lesson-progress-top"><span class="pulse-dot"></span><span>LESSON IN PROGRESS</span><span class="top-divider"></span><span id="progress-label">01 <i>/</i> 06</span></div>
+      <button id="lesson-menu" class="lesson-menu" type="button" aria-expanded="false" aria-controls="lesson-guide">Lesson guide</button><a class="top-exit" href="/">Exit classroom <span>×</span></a>
+    </header>
+
+    <section class="classroom-layout" id="classroom-layout" aria-label="Interactive science lesson">
+      <aside class="lesson-rail panel-surface" id="lesson-guide">
+        <div class="rail-heading"><span class="eyebrow-small">LESSON EXPLORER</span><span class="lesson-number">01</span></div>
+        <h1 class="lesson-title" id="lesson-title">Human heart anatomy</h1>
+        <div class="lesson-meta"><span id="lesson-duration">12 min</span><span>|</span><span id="lesson-subject">Biology</span></div>
+        <p class="lesson-intro" id="lesson-intro">Explore the chambers and follow blood on its journey through the body.</p>
+        <details class="lesson-utilities"><summary>Teaching tools &amp; live class</summary>
+        <button id="guided-tour" class="guided-tour" type="button"><span class="guide-play">▷</span><span><strong>Walk me through it</strong><small>Explore one step at a time</small></span><span class="guide-arrow">→</span></button>
+        <div class="guided-flow-controls" aria-label="Guided flow controls"><button id="guided-prev" type="button" disabled>Previous</button><button id="guided-pause" type="button" disabled>Pause flow</button></div>
+        <nav id="structure-list" hidden aria-hidden="true"></nav><div class="rail-section-title" hidden><span></span></div>
+        <details class="classroom-tool" id="challenge-tool">
+          <summary><span>3D challenge</span><small>Test your model knowledge</small></summary>
+          <div class="classroom-tool-body">
+            <p id="challenge-question" hidden></p>
+            <div class="challenge-choices" id="challenge-choices" hidden></div>
+            <button class="tool-primary" id="challenge-start" type="button">Start quick challenge</button>
+            <p class="tool-status" id="challenge-status" role="status">Pick the requested part in the model or choose its name.</p>
+          </div>
+        </details>
+        <details class="classroom-tool" id="live-room-tool">
+          <summary><span>Live classroom</span><small>Teach or join with a code</small></summary>
+          <div class="classroom-tool-body">
+            <button class="tool-primary" id="create-room" type="button">Start live lesson</button>
+            <label class="room-code-label" for="join-room-code">Student room code</label>
+            <div class="room-join-row"><input id="join-room-code" maxlength="6" autocomplete="off" placeholder="ABC123"><button id="join-room" type="button">Join</button></div>
+            <div class="room-active" id="room-active" hidden>
+              <p><span id="room-role-label">TEACHER ROOM</span><strong id="room-code-display"></strong><button id="copy-room-code" type="button" aria-label="Copy classroom code">Copy</button></p>
+              <button class="room-share-selection" id="share-room-selection" type="button">Share selected structure</button>
+              <label class="sr-only" for="room-note">Teacher note or student question</label>
+              <textarea id="room-note" maxlength="240" rows="2" placeholder="Add a note for the class"></textarea>
+              <button class="room-share-selection" id="send-room-note" type="button">Share note</button>
+              <button class="text-action text-action-quiet" id="leave-room" type="button">Leave live room</button>
+            </div>
+            <p class="tool-status" id="room-status" role="status">Create a room and share its six-character code. Students can join with that code, follow your selected topic, and send questions.</p>
+            <div class="room-feed" id="room-feed" aria-live="polite"></div>
+          </div>
+        </details>
+        <section class="related-lessons" aria-label="Related lessons"><span class="eyebrow-small">RELATED LESSONS</span><div id="related-lessons"></div></section>
+        </details>
+        <div class="rail-bottom"><div class="mini-progress"><span id="mini-progress-fill"></span></div><span id="visited-count">1 of 6 explored</span></div>
+      </aside>
+
+      <section class="world-panel" aria-label="3D classroom scene">
+        <div id="classroom-world" class="classroom-world"></div>
+        <button id="immersive-toggle" class="immersive-toggle" type="button" aria-pressed="false">Focus lab</button>
+        <div class="selection-overlay" aria-live="polite"><small>SELECT · EXPLORE · UNDERSTAND</small><strong id="selection-title">Explore the model</strong><p id="selection-summary">Click a part to discover its function.</p></div>
+        <div class="world-vignette" aria-hidden="true"></div>
+        <div class="world-topline"><span class="live-chip"><i></i> LIVE 3D CLASSROOM</span><span class="world-view-label">DRAG TO ROTATE <span>·</span> CLICK A PART</span></div>
+        <section id="trace-journey" class="trace-journey" aria-label="Guided trace through this model"></section>
+        <a class="model-quiz-launch" id="lesson-catalog-link" href="/quiz?lesson=heart-anatomy"><span class="quiz-icon">✦</span><span><strong>Attempt model questions</strong><small>Apply what you observed in this 3D model</small></span><span class="quiz-arrow">→</span></a>
+        <div class="model-assembly-tools" aria-label="Model assembly controls">
+          <button id="explode-toggle" class="reassemble-button" type="button" aria-pressed="false">Disassemble model</button>
+          <p id="explode-note" class="feature-note" hidden></p>
+        </div>
+        <div id="part-callout-line" class="part-callout-line" aria-hidden="true" hidden></div>
+        <aside id="part-sticky-note" class="part-sticky-note" role="status" aria-live="polite" hidden>
+          <button id="part-sticky-close" type="button" aria-label="Close selected part note">×</button>
+          <small id="part-sticky-kicker">SELECTED PART</small><h3 id="part-sticky-title"></h3><p id="part-sticky-copy"></p>
+          <section id="part-sticky-science" class="part-sticky-section" hidden><strong>WHY IT MATTERS</strong><p id="part-sticky-science-copy"></p></section>
+          <section id="part-sticky-depth" class="part-sticky-section part-sticky-depth"><strong id="part-sticky-depth-label">CLASS DEPTH</strong><p id="part-sticky-depth-copy"></p></section>
+          <section id="part-sticky-analogy" class="part-sticky-section part-sticky-analogy" hidden><strong>EASY EXAMPLE</strong><p id="part-sticky-analogy-copy"></p></section>
+          <div id="part-sticky-flow"></div>
+          <section id="anatomy-inspector" class="sticky-layer-controls" hidden aria-label="Model layers"><span class="eyebrow-small">EXPLORE THIS MODEL</span><div class="anatomy-buttons"><button id="anatomy-inside" type="button" aria-pressed="false">See inside</button><button id="anatomy-nerves" type="button" aria-pressed="false">Nerves</button><button id="anatomy-blood" type="button" aria-pressed="false">Blood flow</button></div><div id="anatomy-journeys" class="anatomy-journeys" hidden></div><details id="anatomy-key" hidden><summary>Layer key and model limits</summary><p id="anatomy-note"></p></details></section>
+        </aside>
+        <div id="model-part-key" hidden aria-hidden="true"></div>
+        <div class="model-caption"><span class="caption-tick"></span><span><strong id="model-heading">HUMAN HEART ANATOMY</strong><small id="model-status">Loading 3D scene…</small></span></div>
+        <div id="scene-error" class="scene-error" hidden>3D scene could not start in this browser. Your lesson and teacher are still available.</div>
+        <div id="model-placeholder" class="model-placeholder" hidden><span>MODEL PLACEHOLDER</span><strong>No reusable GLB is bundled for this topic.</strong><p>The lesson guide, explanations and quiz are ready while this model is being sourced.</p></div>
+        <div class="world-controls" aria-label="3D model controls">
+          <button id="rotate-model" class="world-control" title="Toggle model rotation" aria-label="Toggle model rotation">⟳</button>
+          <button id="reset-view" class="world-control" title="Reset view" aria-label="Reset view">⌖</button>
+          <span class="control-separator"></span>
+          <button id="zoom-out" class="world-control" title="Zoom out" aria-label="Zoom out">−</button>
+          <button id="zoom-in" class="world-control" title="Zoom in" aria-label="Zoom in">+</button>
+        </div>
+        <button id="experiment-button" class="experiment-button" type="button" hidden>Run experiment</button>
+        <div class="xr-controls" id="xr">
+          <span class="xr-help" id="xr-help">XR mode checks this device when selected.</span>
+          <button id="exit-ar-button" class="xr-button xr-exit-button" hidden>Exit AR ×</button>
+          <button id="ar-button" class="xr-button" hidden><span>◇</span> Start AR</button>
+          <button id="vr-button" class="xr-button" hidden><span>◉</span> Enter VR</button>
+        </div>
+        <div class="world-hint"><span class="hint-icon">⌖</span> Select a lesson topic to focus its model part</div>
+        <div id="xr-reticle-note" class="xr-reticle-note" hidden>Move your device to find a surface, then tap to place the model.</div>
+      </section>
+
+      <aside class="insight-rail">
+        <div class="teaching-tabs" role="tablist" aria-label="Teaching panels"><button type="button" role="tab" data-teaching-tab="explain" aria-selected="true">Understand</button><button type="button" role="tab" data-teaching-tab="tools" aria-selected="false">Try it</button><button type="button" role="tab" data-teaching-tab="parts" aria-selected="false">My notes</button></div>
+        <section class="panel-surface activity-panel" data-teaching-panel="tools" role="tabpanel" hidden><p>Preparing classroom activities…</p></section>
+        <section class="insight-card panel-surface" data-teaching-panel="explain" role="tabpanel">
+          <div class="insight-header"><span class="eyebrow-small">ONE PART, ONE CLEAR IDEA</span></div><label class="part-picker-label" for="part-picker">Explore a part<select id="part-picker" aria-label="Explore a model part"></select></label>
+          <div class="part-stepper"><button type="button" id="explain-prev">← Previous part</button><button type="button" id="explain-next">Next part →</button></div>
+          <div class="detail-kicker" id="detail-kicker">THE BIG PICTURE</div>
+          <h2 id="detail-title">Blood circulation</h2>
+          <p id="detail-copy">A one-way loop through the heart, lungs, and body.</p><details class="science-detail"><summary>Read the science behind it</summary><p id="detail-science"></p></details>
+          <div class="analogy-card"><small>AN EVERYDAY EXAMPLE</small><p id="detail-analogy"></p></div>
+          <div class="flow-card"><div class="flow-icon">↻</div><div><span>WHAT HAPPENS NEXT</span><p id="detail-flow">Right heart → lungs → left heart → body</p></div></div>
+          <details class="inspection-tools"><summary>Model tools and learning goals</summary>
+          <div class="model-selection-note" id="detail-model-note" aria-live="polite">Select a topic to focus a named model part or a labeled concept marker.</div>
+          <label class="speed-control" for="model-speed">Animation speed <select id="model-speed"><option value="0">Paused</option><option value="0.25">Slow · ¼ speed</option><option value="0.5">Half speed</option><option value="1" selected>Normal</option></select></label>
+          <button id="section-toggle" class="text-action" type="button" aria-pressed="false">Cutaway view</button>
+          <p id="section-note" class="feature-note" hidden>Front surfaces are clipped to reveal geometry already inside this model. Open edges are uncapped; this does not create missing internal anatomy.</p>
+          <button id="isolate-model" class="text-action text-action-quiet" type="button" disabled>Focus selected part</button>
+          <button id="biology-process-toggle" class="text-action" type="button" aria-pressed="false" disabled hidden>Animate process <span>↗</span></button>
+          <p id="biology-process-note" class="feature-note" hidden></p>
+          <details class="learning-objectives"><summary>LEARNING GOALS</summary><ul id="learning-objectives"></ul></details>
+          <details class="model-inventory" id="model-inventory-details"><summary>3D model mesh inventory</summary><p id="model-inventory-note">Loading the source model inventory.</p><ul id="model-inventory"></ul></details>
+          </details>
+          <button id="reset-selection" class="text-action text-action-quiet" type="button">Reset topic selection</button>
+        </section>
+
+        <section class="panel-surface lesson-notes" data-teaching-panel="parts" role="tabpanel" hidden><span class="eyebrow-small">MAKE IT YOURS</span><h2>What did you learn?</h2><p>Write one idea in your own words. Add a question you want to ask your teacher.</p><label for="lesson-notes">My lesson notes</label><textarea id="lesson-notes" rows="9" maxlength="4000" placeholder="I noticed…
+This part helps by…
+My question is…"></textarea><p id="notes-status" role="status">Saved on this browser for this lesson.</p><button id="save-part-note" type="button">Add the current explanation</button><button id="download-notes" type="button">Download notes</button></section>
+      </aside>
+    </section>
+    <footer class="classroom-footer"><span>SMARTCLASS VR <i>·</i> <span id="classroom-footer-subject">BIOLOGY LAB</span></span><span id="asset-attribution">LOADING LESSON MODEL…</span><a href="/progress">My progress <span>↗</span></a></footer>
+  </main>
+  <script type="module" src="{{ url_for('static', filename='classroom.js') }}"></script>
+</body>
+</html>

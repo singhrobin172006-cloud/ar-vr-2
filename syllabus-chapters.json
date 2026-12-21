@@ -1,0 +1,156 @@
+{
+  "8": {
+    "Biology": [
+      "Transport of Food and Minerals in Plants",
+      "Reproduction in Plants and Animals",
+      "Ecosystems",
+      "Human Body: Endocrine, Circulatory and Nervous Systems",
+      "Health and Hygiene",
+      "Food Production"
+    ],
+    "Chemistry": [
+      "Matter",
+      "Physical and Chemical Changes",
+      "Elements, Compounds and Mixtures",
+      "Atomic Structure",
+      "Language of Chemistry",
+      "Chemical Reactions",
+      "Hydrogen",
+      "Water",
+      "Carbon and its Compounds"
+    ],
+    "Physics": [
+      "Matter",
+      "Physical Quantities and Measurement",
+      "Force and Pressure",
+      "Energy",
+      "Light Energy",
+      "Heat Transfer",
+      "Sound",
+      "Electricity"
+    ],
+    "Mathematics": [
+      "Number System",
+      "Ratio and Proportion",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Data Handling"
+    ],
+    "Geography": [
+      "Weather and Climate",
+      "Practical Study of Climate",
+      "Europe: Land and Resources",
+      "Europe: People and Economic Activities",
+      "Bangalore: The Silicon Valley of India",
+      "Asia: Land and Resources",
+      "Asia: People",
+      "India: Relief Features and Drainage",
+      "India: Fauna",
+      "Plantations in Kerala",
+      "Wheat Cultivation in Punjab",
+      "India: Climate"
+    ]
+  },
+  "9": {
+    "Biology": [
+      "Basic Biology",
+      "Flowering Plants",
+      "Plant Physiology",
+      "Diversity in Living Organisms",
+      "Human Anatomy and Physiology",
+      "Health and Hygiene",
+      "Waste Generation and Management"
+    ],
+    "Chemistry": [
+      "The Language of Chemistry",
+      "Chemical Changes and Reactions",
+      "Water",
+      "Atomic Structure and Chemical Bonding",
+      "The Periodic Table",
+      "Study of the First Element: Hydrogen",
+      "Study of Gas Laws",
+      "Atmospheric Pollution"
+    ],
+    "Physics": [
+      "Measurements and Experimentation",
+      "Motion in One Dimension",
+      "Laws of Motion",
+      "Fluids",
+      "Heat and Energy",
+      "Light",
+      "Sound",
+      "Electricity and Magnetism"
+    ],
+    "Mathematics": [
+      "Pure Arithmetic",
+      "Commercial Mathematics",
+      "Algebra",
+      "Geometry",
+      "Statistics",
+      "Mensuration",
+      "Trigonometry",
+      "Co-ordinate Geometry"
+    ],
+    "Geography": [
+      "Our World",
+      "Structure of the Earth",
+      "Hydrosphere",
+      "Atmosphere",
+      "Pollution",
+      "Natural Regions of the World"
+    ]
+  },
+  "10": {
+    "Biology": [
+      "Basic Biology",
+      "Plant Physiology",
+      "Human Anatomy and Physiology",
+      "Population",
+      "Human Evolution",
+      "Pollution"
+    ],
+    "Chemistry": [
+      "Periodic Properties and Variations",
+      "Chemical Bonding",
+      "Study of Acids, Bases and Salts",
+      "Analytical Chemistry",
+      "Mole Concept and Stoichiometry",
+      "Electrolysis",
+      "Metallurgy",
+      "Study of Compounds",
+      "Organic Chemistry"
+    ],
+    "Physics": [
+      "Force, Work, Power and Energy",
+      "Light",
+      "Sound",
+      "Electricity and Magnetism",
+      "Heat",
+      "Modern Physics"
+    ],
+    "Mathematics": [
+      "Commercial Mathematics",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Trigonometry",
+      "Statistics",
+      "Probability"
+    ],
+    "Geography": [
+      "Interpretation of Topographical Maps",
+      "Map of India",
+      "Location, Extent and Physical Features",
+      "Climate",
+      "Soil Resources",
+      "Natural Vegetation",
+      "Water Resources",
+      "Mineral and Energy Resources",
+      "Agriculture",
+      "Manufacturing Industries",
+      "Transport",
+      "Waste Management"
+    ]
+  }
+}

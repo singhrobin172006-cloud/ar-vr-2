@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#eff5f8"><title>Experiment studio · SmartClass VR</title>
+<link rel="icon" href="/static/favicon.svg"><link rel="stylesheet" href="/static/smartclass.css"><link rel="stylesheet" href="/static/light-theme.css"><link rel="stylesheet" href="/static/lab.css">
+<script type="importmap">{"imports":{"three":"/static/vendor/three/build/three.module.min.js"}}</script><link rel="stylesheet" href="/static/product-upgrade.css"></head>
+<body class="lab-page">
+<header class="site-header"><a class="brand" href="/"><span class="brand-mark">S</span> SMARTCLASS VR</a><nav class="site-nav"><a href="/periodic-table">Periodic table</a><a href="/studio">3D build studio</a><a href="/progress">My progress</a><a href="/dashboard">Learning library</a><button id="present" type="button">Presentation mode</button></nav></header>
+<main class="lab-main"><a class="studio-link" href="/studio?type=experiment">Browse laboratories by class and subject →</a>
+  <div class="lab-heading"><div><span class="eyebrow-small">PREDICT · EXPERIMENT · EXPLAIN</span><h1>Experiment studio</h1></div><label>Choose a lab<select id="lab-kind"><option value="pendulum">Pendulum · Class 9</option><option value="circuit">Ohm’s law · Class 9</option><option value="motor">Electric motor · Class 10</option></select></label></div>
+  <div class="lab-layout">
+    <section class="lab-visual">
+      <div id="lab-view" class="lab-view"><div class="lab-view-top"><span id="scene-title">Pendulum laboratory</span><span>Drag to orbit · scroll to zoom</span></div><p id="lab-scene-error" hidden>3D could not start. Reload in a browser with WebGL enabled.</p><p id="scene-caption" role="status">Change a variable, make a prediction, then run the experiment.</p><div class="lab-scene-tools"><button id="home-view" type="button">Reset view</button><button id="separate" type="button" hidden>Inspect parts</button></div></div>
+      <section class="plot-panel"><div class="plot-heading"><h2 id="plot-title">Angular displacement over time</h2><span id="plot-value"></span><button id="export-plot" type="button">Save graph</button></div><canvas id="lab-plot" aria-label="Calculated experiment graph"></canvas><p id="plot-note"></p></section>
+    </section>
+    <aside class="lab-panel">
+      <div class="lab-tabs" role="tablist"><button role="tab" data-tab="experiment" aria-selected="true">Experiment</button><button role="tab" data-tab="practical" aria-selected="false">3D practical</button></div>
+      <section id="experiment-panel"><h2 id="experiment-title">Pendulum lab</h2><p id="experiment-intro"></p><div id="lab-fields"></div>
+        <label id="prediction-label">Predict the period (seconds)<input id="prediction" type="number" min="0.001" step="any" placeholder="Your prediction"></label>
+        <div class="lab-buttons"><button id="run-lab" class="lab-primary" type="button">Run experiment</button><button id="pause-lab" type="button">Pause</button></div>
+        <div class="lab-playback"><label for="playback">Animation speed<select id="playback"><option value="0.5">Slow · ½ speed</option><option value="1" selected>Normal</option><option value="2">Fast · 2× speed</option></select></label><button id="reset-experiment" type="button">Reset settings</button></div><p id="prediction-feedback" role="status"></p><div id="lab-readings" class="lab-readings"></div><p id="formula" class="formula"></p><details class="lab-assumptions"><summary>How this model works</summary><p id="assumptions" class="lab-small"></p></details>
+        <section id="motor-guide" hidden><h3>Follow the mechanism</h3><div id="guide-parts"></div><p id="part-description"></p><button id="guide-next" type="button">Next step →</button><a href="/classroom?lesson=electric-motor&amp;grade=10">Open the full motor lesson ↗</a></section>
+        <section id="observations"><div class="plot-heading"><h3>Observation notebook</h3><button id="export-csv" type="button">Export CSV</button></div><p class="lab-small">Runs are saved on this browser. Results are calculated, not physical measurements.</p><div class="observation-scroll"><table><thead id="observation-head"></thead><tbody id="observation-body"></tbody></table></div></section>
+      </section>
+      <section id="practical-panel" hidden><a class="studio-link" href="/studio?type=assembly">Explore all model-building challenges →</a><span class="eyebrow-small">MOTOR PRACTICAL · 100 POINTS</span><h2>Understand it. Build it.</h2><p>Identify three parts, return three components to their correct positions, then explain the motor’s operation.</p><p class="lab-small">First attempts earn points. Corrections help you finish but do not erase earlier mistakes.</p><button id="start-practical" class="lab-primary" type="button">Start motor practical</button>
+        <div id="practical-task" hidden><p id="exam-stage" class="eyebrow-small"></p><h3 id="exam-prompt"></h3><p id="exam-feedback" role="status"></p><div id="exam-controls"></div><button id="cancel-practical" type="button">End attempt without saving</button></div>
+        <div id="practical-result" aria-live="polite"></div><h3>Saved practicals</h3><div id="practical-history"></div>
+      </section>
+    </aside>
+  </div>
+</main><script type="module" src="/static/lab.js"></script></body></html>

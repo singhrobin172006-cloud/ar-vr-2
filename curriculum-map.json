@@ -1,0 +1,1138 @@
+{
+  "heart-anatomy": {
+    "grade": 10,
+    "chapter": "Human Anatomy and Physiology: Circulation",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "heart-anatomy",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Human Anatomy and Physiology: Circulation",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 9,
+      "section": "Human Anatomy and Physiology: Circulation"
+    }
+  },
+  "water-molecule": {
+    "grade": 9,
+    "chapter": "Atomic Structure and Chemical Bonding",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 5,
+    "section": "Atomic Structure and Chemical Bonding"
+  },
+  "pendulum-motion": {
+    "grade": 9,
+    "chapter": "Measurements and Experimentation",
+    "status": "supplied-syllabus",
+    "source": "10.-Physics.pdf",
+    "page": 4,
+    "section": "Measurements and Experimentation"
+  },
+  "brain-anatomy": {
+    "grade": 10,
+    "chapter": "Human Anatomy and Physiology: Nervous System",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "The human brain",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Human Anatomy and Physiology: Nervous System",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 10,
+      "section": "Human Anatomy and Physiology: Nervous System"
+    }
+  },
+  "lung-anatomy": {
+    "grade": 10,
+    "chapter": "Human Anatomy and Physiology: Respiration",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Lungs and gas exchange",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Human Anatomy and Physiology: Respiration",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 6,
+      "section": "Human Anatomy and Physiology: Respiration"
+    }
+  },
+  "skeletal-system": {
+    "grade": 9,
+    "chapter": "Human Anatomy and Physiology: Skeleton",
+    "status": "supplied-syllabus",
+    "source": "12.-Biology icse.pdf",
+    "page": 6,
+    "section": "Human Anatomy and Physiology: Skeleton"
+  },
+  "human-eye": {
+    "grade": 8,
+    "chapter": "Human Anatomy and Physiology: Sense Organs",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "The human eye",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Human Anatomy and Physiology: Sense Organs",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 10,
+      "section": "Human Anatomy and Physiology: Sense Organs"
+    }
+  },
+  "cell-structure": {
+    "grade": 9,
+    "chapter": "Inside an animal cell",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Inside an animal cell",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Basic Biology: Cell Structure",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 4,
+      "section": "Basic Biology: Cell Structure"
+    }
+  },
+  "dna-structure": {
+    "grade": 10,
+    "chapter": "Basic Biology: Chromosomes",
+    "status": "supplied-syllabus",
+    "source": "12.-Biology icse.pdf",
+    "page": 8,
+    "section": "Basic Biology: Chromosomes"
+  },
+  "electric-circuits": {
+    "grade": 10,
+    "chapter": "Series and parallel circuits",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Series and parallel circuits",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Electricity and Magnetism",
+      "status": "supplied-syllabus",
+      "source": "10.-Physics.pdf",
+      "page": 6,
+      "section": "Electricity and Magnetism"
+    }
+  },
+  "magnetism": {
+    "grade": 10,
+    "chapter": "Bar magnet and solenoid fields",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Bar magnet and solenoid fields",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Electricity and Magnetism",
+      "status": "supplied-syllabus",
+      "source": "10.-Physics.pdf",
+      "page": 7,
+      "section": "Electricity and Magnetism"
+    }
+  },
+  "optics-basics": {
+    "grade": 10,
+    "chapter": "Converging and diverging lens rays",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Converging and diverging lens rays",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Light: Refraction and Lenses",
+      "status": "supplied-syllabus",
+      "source": "10.-Physics.pdf",
+      "page": 10,
+      "section": "Light: Refraction and Lenses"
+    }
+  },
+  "simple-machines": {
+    "grade": 10,
+    "chapter": "Force, Work, Power and Energy: Levers",
+    "status": "supplied-syllabus",
+    "source": "10.-Physics.pdf",
+    "page": 9,
+    "section": "Force, Work, Power and Energy: Levers"
+  },
+  "atomic-structure": {
+    "grade": 9,
+    "chapter": "Bohr shell models: first 18 elements",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Bohr shell models: first 18 elements",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Atomic Structure and Chemical Bonding",
+      "status": "supplied-syllabus",
+      "source": "11.-Chemistry.pdf",
+      "page": 5,
+      "section": "Atomic Structure and Chemical Bonding"
+    }
+  },
+  "chemical-bonds": {
+    "grade": 9,
+    "chapter": "Atomic Structure and Chemical Bonding",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 5,
+    "section": "Atomic Structure and Chemical Bonding"
+  },
+  "molecule-shapes": {
+    "grade": 9,
+    "chapter": "Atmospheric Pollution: Carbon Dioxide",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 7,
+    "section": "Atmospheric Pollution: Carbon Dioxide"
+  },
+  "lab-equipment": {
+    "grade": 8,
+    "chapter": "Foundation: Laboratory Apparatus",
+    "status": "foundation"
+  },
+  "earth-layers": {
+    "grade": 8,
+    "chapter": "Structure of the Earth",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Inside planet Earth",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Structure of the Earth",
+      "status": "supplied-syllabus",
+      "source": "ICSE-Geography.pdf",
+      "page": 4,
+      "section": "Structure of the Earth"
+    }
+  },
+  "coordinate-space": {
+    "grade": 9,
+    "chapter": "Coordinate Geometry",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Cartesian coordinates in a plane",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Coordinate Geometry",
+      "status": "supplied-syllabus",
+      "source": "9.-Mathematics.pdf",
+      "page": 7,
+      "section": "Coordinate Geometry"
+    }
+  },
+  "neuron": {
+    "grade": 10,
+    "chapter": "Human Anatomy and Physiology: Nervous System",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Neuron and nerve impulses",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Human Anatomy and Physiology: Nervous System",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 10,
+      "section": "Human Anatomy and Physiology: Nervous System"
+    }
+  },
+  "nephron": {
+    "grade": 10,
+    "chapter": "Human Anatomy and Physiology: Excretion",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Kidney nephron and filtration",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Human Anatomy and Physiology: Excretion",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 9,
+      "section": "Human Anatomy and Physiology: Excretion"
+    }
+  },
+  "leaf-section": {
+    "grade": 10,
+    "chapter": "Plant Physiology: Photosynthesis",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Inside a leaf",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Plant Physiology: Photosynthesis",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 9,
+      "section": "Plant Physiology: Photosynthesis"
+    }
+  },
+  "ionic-lattice": {
+    "grade": 10,
+    "chapter": "Chemical Bonding",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 8,
+    "section": "Chemical Bonding"
+  },
+  "organic-molecule": {
+    "grade": 10,
+    "chapter": "Organic Chemistry",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 8,
+    "section": "Organic Chemistry"
+  },
+  "electrolysis": {
+    "grade": 10,
+    "chapter": "Electrolysis",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Electrolysis of water",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Electrolysis",
+      "status": "supplied-syllabus",
+      "source": "11.-Chemistry.pdf",
+      "page": 10,
+      "section": "Electrolysis"
+    }
+  },
+  "electric-motor": {
+    "grade": 10,
+    "chapter": "Electricity and Magnetism: Motor",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Electric motor in motion",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Electricity and Magnetism: Motor",
+      "status": "supplied-syllabus",
+      "source": "10.-Physics.pdf",
+      "page": 11,
+      "section": "Electricity and Magnetism: Motor"
+    }
+  },
+  "wave-lab": {
+    "grade": 9,
+    "chapter": "Propagation of Sound Waves",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Longitudinal sound waves",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Propagation of Sound Waves",
+      "status": "supplied-syllabus",
+      "source": "10.-Physics.pdf",
+      "page": 6,
+      "section": "Propagation of Sound Waves"
+    }
+  },
+  "transformer": {
+    "grade": 10,
+    "chapter": "Electricity and Magnetism: Induction",
+    "status": "supplied-syllabus",
+    "source": "10.-Physics.pdf",
+    "page": 11,
+    "section": "Electricity and Magnetism: Induction"
+  },
+  "volcano": {
+    "grade": 9,
+    "chapter": "Structure of the Earth: Volcanoes",
+    "status": "supplied-syllabus",
+    "source": "ICSE-Geography.pdf",
+    "page": 5,
+    "section": "Structure of the Earth: Volcanoes"
+  },
+  "plate-boundary": {
+    "grade": 9,
+    "chapter": "Structure of the Earth: Earthquakes",
+    "status": "supplied-syllabus",
+    "source": "ICSE-Geography.pdf",
+    "page": 5,
+    "section": "Structure of the Earth: Earthquakes"
+  },
+  "river-basin": {
+    "grade": 9,
+    "chapter": "Weathering and Denudation: Rivers",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "River drainage basin",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Weathering and Denudation: Rivers",
+      "status": "supplied-syllabus",
+      "source": "ICSE-Geography.pdf",
+      "page": 5,
+      "section": "Weathering and Denudation: Rivers"
+    }
+  },
+  "mensuration-solids": {
+    "grade": 10,
+    "chapter": "Combined solids: cylinder, cone and hemisphere",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Combined solids: cylinder, cone and hemisphere",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Mensuration: Cylinder, Cone and Sphere",
+      "status": "supplied-syllabus",
+      "source": "9.-Mathematics.pdf",
+      "page": 10,
+      "section": "Mensuration: Cylinder, Cone and Sphere"
+    }
+  },
+  "right-triangle": {
+    "grade": 9,
+    "chapter": "Geometry: Pythagoras Theorem",
+    "status": "supplied-syllabus",
+    "source": "9.-Mathematics.pdf",
+    "page": 5,
+    "section": "Geometry: Pythagoras Theorem"
+  },
+  "alveoli-exchange": {
+    "grade": 9,
+    "chapter": "Human Anatomy and Physiology: Gas Exchange",
+    "status": "supplied-syllabus",
+    "source": "12.-Biology icse.pdf",
+    "page": 6,
+    "section": "Human Anatomy and Physiology: Gas Exchange"
+  },
+  "distillation-lab": {
+    "grade": 9,
+    "chapter": "Fractional distillation",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Fractional distillation",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Foundation: Separation of Mixtures",
+      "status": "foundation"
+    }
+  },
+  "prism-dispersion": {
+    "grade": 10,
+    "chapter": "Light: Dispersion",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Prism and colour dispersion",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Light: Dispersion",
+      "status": "supplied-syllabus",
+      "source": "10.-Physics.pdf",
+      "page": 10,
+      "section": "Light: Dispersion"
+    }
+  },
+  "contour-landscape": {
+    "grade": 10,
+    "chapter": "Interpretation of Topographical Maps",
+    "status": "supplied-syllabus",
+    "source": "ICSE-Geography.pdf",
+    "page": 8,
+    "section": "Interpretation of Topographical Maps"
+  },
+  "cuboid-net": {
+    "grade": 8,
+    "chapter": "Foundation: Nets and Surface Area",
+    "status": "foundation"
+  },
+  "flower": {
+    "grade": 10,
+    "chapter": "Flowering Plants",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Bisexual flower and pollination",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Flowering Plants",
+      "status": "supplied-syllabus",
+      "source": "12.-Biology icse.pdf",
+      "page": 4,
+      "section": "Flowering Plants"
+    }
+  },
+  "seed-germination": {
+    "grade": 9,
+    "chapter": "Plant Physiology: Seeds",
+    "status": "supplied-syllabus",
+    "source": "12.-Biology icse.pdf",
+    "page": 5,
+    "section": "Plant Physiology: Seeds"
+  },
+  "mitosis": {
+    "grade": 10,
+    "chapter": "Basic Biology: Cell Division",
+    "status": "supplied-syllabus",
+    "source": "12.-Biology icse.pdf",
+    "page": 8,
+    "section": "Basic Biology: Cell Division"
+  },
+  "root-hair": {
+    "grade": 10,
+    "chapter": "Plant Physiology: Absorption by Roots",
+    "status": "supplied-syllabus",
+    "source": "12.-Biology icse.pdf",
+    "page": 8,
+    "section": "Plant Physiology: Absorption by Roots"
+  },
+  "neutralization": {
+    "grade": 10,
+    "chapter": "Study of Acids, Bases and Salts",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 9,
+    "section": "Study of Acids, Bases and Salts"
+  },
+  "periodic-trends": {
+    "grade": 10,
+    "chapter": "Periodic Properties",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 8,
+    "section": "Periodic Properties"
+  },
+  "hydrogen-preparation": {
+    "grade": 9,
+    "chapter": "Study of the First Element: Hydrogen",
+    "status": "supplied-syllabus",
+    "source": "11.-Chemistry.pdf",
+    "page": 6,
+    "section": "Study of the First Element: Hydrogen"
+  },
+  "buoyancy": {
+    "grade": 9,
+    "chapter": "Fluids: Upthrust and Floatation",
+    "status": "supplied-syllabus",
+    "source": "10.-Physics.pdf",
+    "page": 5,
+    "section": "Fluids: Upthrust and Floatation"
+  },
+  "calorimetry": {
+    "grade": 10,
+    "chapter": "Heat: Calorimetry",
+    "status": "supplied-syllabus",
+    "source": "10.-Physics.pdf",
+    "page": 11,
+    "section": "Heat: Calorimetry"
+  },
+  "pulley-system": {
+    "grade": 10,
+    "chapter": "Force, Work, Power and Energy: Pulleys",
+    "status": "supplied-syllabus",
+    "source": "10.-Physics.pdf",
+    "page": 9,
+    "section": "Force, Work, Power and Energy: Pulleys"
+  },
+  "atmosphere": {
+    "grade": 9,
+    "chapter": "Atmosphere: Composition and Structure",
+    "status": "supplied-syllabus",
+    "source": "ICSE-Geography.pdf",
+    "page": 5,
+    "section": "Atmosphere: Composition and Structure"
+  },
+  "rainwater-harvesting": {
+    "grade": 10,
+    "chapter": "Water Resources",
+    "status": "supplied-syllabus",
+    "source": "ICSE-Geography.pdf",
+    "page": 9,
+    "section": "Water Resources"
+  },
+  "soil-profile": {
+    "grade": 8,
+    "chapter": "Soil profile: layers below our feet",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Soil profile: layers below our feet",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Soil Resources",
+      "status": "supplied-syllabus",
+      "source": "ICSE-Geography.pdf",
+      "page": 9,
+      "section": "Soil Resources"
+    }
+  },
+  "circle-tangent": {
+    "grade": 10,
+    "chapter": "Geometry: Tangent and Secant Properties",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Circle, radius and tangent",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Geometry: Tangent and Secant Properties",
+      "status": "supplied-syllabus",
+      "source": "9.-Mathematics.pdf",
+      "page": 10,
+      "section": "Geometry: Tangent and Secant Properties"
+    }
+  },
+  "trig-height": {
+    "grade": 10,
+    "chapter": "Angles of elevation and depression",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Angles of elevation and depression",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Trigonometry: Heights and Distances",
+      "status": "supplied-syllabus",
+      "source": "9.-Mathematics.pdf",
+      "page": 10,
+      "section": "Trigonometry: Heights and Distances"
+    }
+  },
+  "cell-comparison": {
+    "grade": 8,
+    "chapter": "Plant and animal cells: first look",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Plant and animal cells: first look",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Plant and animal cells: first look",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Plant and animal cells: first look"
+    }
+  },
+  "male-reproduction": {
+    "grade": 8,
+    "chapter": "Human male reproductive system",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Human male reproductive system",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Human male reproductive system",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Human male reproductive system"
+    }
+  },
+  "female-reproduction": {
+    "grade": 8,
+    "chapter": "Human female reproductive system",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Human female reproductive system",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Human female reproductive system",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Human female reproductive system"
+    }
+  },
+  "amoeba-fission": {
+    "grade": 8,
+    "chapter": "Amoeba: binary fission",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Amoeba: binary fission",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Amoeba: binary fission",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Amoeba: binary fission"
+    }
+  },
+  "nitrogen-cycle": {
+    "grade": 8,
+    "chapter": "Nitrogen cycle",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Nitrogen cycle",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Nitrogen cycle",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Nitrogen cycle"
+    }
+  },
+  "plant-cell-detail": {
+    "grade": 9,
+    "chapter": "Inside a plant cell",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Inside a plant cell",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Inside a plant cell",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Inside a plant cell"
+    }
+  },
+  "plant-tissues": {
+    "grade": 9,
+    "chapter": "Plant tissues: three support systems",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Plant tissues: three support systems",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Plant tissues: three support systems",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Plant tissues: three support systems"
+    }
+  },
+  "animal-tissues": {
+    "grade": 9,
+    "chapter": "Animal tissues: nerves and muscles",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Animal tissues: nerves and muscles",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Animal tissues: nerves and muscles",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Animal tissues: nerves and muscles"
+    }
+  },
+  "water-cycle": {
+    "grade": 9,
+    "chapter": "Water cycle",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Water cycle",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Water cycle",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Water cycle"
+    }
+  },
+  "carbon-cycle": {
+    "grade": 9,
+    "chapter": "Carbon cycle",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Carbon cycle",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Carbon cycle",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Carbon cycle"
+    }
+  },
+  "digestive-system": {
+    "grade": 10,
+    "chapter": "Human digestive system",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Human digestive system",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Human digestive system",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Human digestive system"
+    }
+  },
+  "reflex-arc": {
+    "grade": 10,
+    "chapter": "Reflex arc: a rapid response",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Reflex arc: a rapid response",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Reflex arc: a rapid response",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Reflex arc: a rapid response"
+    }
+  },
+  "reflection-laws": {
+    "grade": 8,
+    "chapter": "Laws of reflection",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Laws of reflection",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Laws of reflection",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Laws of reflection"
+    }
+  },
+  "candle-flame": {
+    "grade": 8,
+    "chapter": "Inside a candle flame",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Inside a candle flame",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Inside a candle flame",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Inside a candle flame"
+    }
+  },
+  "motion-graphs": {
+    "grade": 9,
+    "chapter": "Distance–time and velocity–time graphs",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Distance–time and velocity–time graphs",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Distance–time and velocity–time graphs",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Distance–time and velocity–time graphs"
+    }
+  },
+  "spherical-mirrors": {
+    "grade": 10,
+    "chapter": "Concave and convex mirror rays",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Concave and convex mirror rays",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Concave and convex mirror rays",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Concave and convex mirror rays"
+    }
+  },
+  "electric-generator": {
+    "grade": 10,
+    "chapter": "Electric generator",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Electric generator",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Electric generator",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Electric generator"
+    }
+  },
+  "copper-electroplating": {
+    "grade": 8,
+    "chapter": "Copper electroplating",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Copper electroplating",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Copper electroplating",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Copper electroplating"
+    }
+  },
+  "coal-distillation": {
+    "grade": 8,
+    "chapter": "Destructive distillation of coal",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Destructive distillation of coal",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Destructive distillation of coal",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Destructive distillation of coal"
+    }
+  },
+  "sublimation": {
+    "grade": 9,
+    "chapter": "Separation by sublimation",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Separation by sublimation",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Separation by sublimation",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Separation by sublimation"
+    }
+  },
+  "chromatography": {
+    "grade": 9,
+    "chapter": "Paper chromatography",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Paper chromatography",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Paper chromatography",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Paper chromatography"
+    }
+  },
+  "particle-states": {
+    "grade": 9,
+    "chapter": "Particles in solids, liquids and gases",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Particles in solids, liquids and gases",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Particles in solids, liquids and gases",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Particles in solids, liquids and gases"
+    }
+  },
+  "steam-metal": {
+    "grade": 10,
+    "chapter": "Action of steam on hot iron",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Action of steam on hot iron",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Action of steam on hot iron",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Action of steam on hot iron"
+    }
+  },
+  "soap-micelle": {
+    "grade": 10,
+    "chapter": "Soap: formation of a micelle",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Soap: formation of a micelle",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Soap: formation of a micelle",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Soap: formation of a micelle"
+    }
+  },
+  "ph-scale": {
+    "grade": 10,
+    "chapter": "pH scale and indicator colours",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "pH scale and indicator colours",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "pH scale and indicator colours",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "pH scale and indicator colours"
+    }
+  },
+  "quadrilaterals": {
+    "grade": 8,
+    "chapter": "Types of quadrilaterals",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Types of quadrilaterals",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Types of quadrilaterals",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Types of quadrilaterals"
+    }
+  },
+  "pie-chart": {
+    "grade": 8,
+    "chapter": "Pie charts: parts of a whole",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Pie charts: parts of a whole",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Pie charts: parts of a whole",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Pie charts: parts of a whole"
+    }
+  },
+  "prisms-pyramids": {
+    "grade": 8,
+    "chapter": "Prisms and pyramids",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Prisms and pyramids",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Prisms and pyramids",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Prisms and pyramids"
+    }
+  },
+  "triangle-congruence": {
+    "grade": 9,
+    "chapter": "Triangle congruence: SSS, SAS, ASA, RHS",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Triangle congruence: SSS, SAS, ASA, RHS",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Triangle congruence: SSS, SAS, ASA, RHS",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Triangle congruence: SSS, SAS, ASA, RHS"
+    }
+  },
+  "circle-angles": {
+    "grade": 9,
+    "chapter": "Angles subtended by an arc",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Angles subtended by an arc",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Angles subtended by an arc",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Angles subtended by an arc"
+    }
+  },
+  "histogram-polygon": {
+    "grade": 9,
+    "chapter": "Histogram and frequency polygon",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Histogram and frequency polygon",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Histogram and frequency polygon",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Histogram and frequency polygon"
+    }
+  },
+  "ogive": {
+    "grade": 10,
+    "chapter": "Cumulative frequency curves",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Cumulative frequency curves",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "Cumulative frequency curves",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Cumulative frequency curves"
+    }
+  },
+  "farming-types": {
+    "grade": 8,
+    "chapter": "Types of farming",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Types of farming",
+    "previous_reference": {
+      "grade": 8,
+      "chapter": "Types of farming",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Types of farming"
+    }
+  },
+  "india-physical": {
+    "grade": 9,
+    "chapter": "Physical regions of India",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Physical regions of India",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Physical regions of India",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Physical regions of India"
+    }
+  },
+  "indian-monsoon": {
+    "grade": 9,
+    "chapter": "Indian monsoon: seasonal winds",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "Indian monsoon: seasonal winds",
+    "previous_reference": {
+      "grade": 9,
+      "chapter": "Indian monsoon: seasonal winds",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "Indian monsoon: seasonal winds"
+    }
+  },
+  "india-soils": {
+    "grade": 10,
+    "chapter": "India: major soil regions",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "India: major soil regions",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "India: major soil regions",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "India: major soil regions"
+    }
+  },
+  "india-crops": {
+    "grade": 10,
+    "chapter": "India: rice and wheat regions",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "India: rice and wheat regions",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "India: rice and wheat regions",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "India: rice and wheat regions"
+    }
+  },
+  "india-minerals": {
+    "grade": 10,
+    "chapter": "India: iron ore and coal locations",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "India: iron ore and coal locations",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "India: iron ore and coal locations",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "India: iron ore and coal locations"
+    }
+  },
+  "india-transport": {
+    "grade": 10,
+    "chapter": "India: major seaports and airports",
+    "status": "user-requested-coverage",
+    "source": "User topic list, 10 November 2026",
+    "section": "India: major seaports and airports",
+    "previous_reference": {
+      "grade": 10,
+      "chapter": "India: major seaports and airports",
+      "status": "user-requested-coverage",
+      "source": "User topic list, 10 November 2026",
+      "section": "India: major seaports and airports"
+    }
+  }
+}

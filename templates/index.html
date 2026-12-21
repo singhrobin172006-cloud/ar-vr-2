@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff5f8">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <title>SmartClass VR — Learning in a new dimension</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='smartclass.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='light-theme.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='landing-future.css') }}">
+<script type="importmap">{"imports":{"three":"/static/vendor/three/build/three.module.min.js"}}</script>
+<link rel="stylesheet" href="/static/product-upgrade.css"></head>
+<body class="landing-page">
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">S</span><span>SMARTCLASS<span class="brand-vr"> VR</span><small>SEE IT. UNDERSTAND IT.</small></span></a>
+    <nav class="site-nav"><a href="/chemistry-atlas">Chemistry atlas</a><a href="/periodic-table">Periodic table</a><a href="/physics-atlas">Physics atlas</a><a href="/progress">My progress</a><a class="nav-cta" href="/dashboard">Explore the library ↗</a></nav>
+  </header>
+  <main>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <section class="landing-hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> A NEW WAY TO UNDERSTAND</div>
+        <h1>Step inside<br>your next <span>discovery.</span></h1>
+        <p>Turn a difficult concept into something you can explore. Rotate a model, open its parts, and explain one idea at a time.</p>
+        <div class="landing-actions"><a class="button button-primary" href="/dashboard">Find your lesson →</a><a class="button button-quiet" href="/lab?mode=motor">Try the motor practical ↗</a></div>
+        <div class="hero-tags"><span>Classes 8–10</span><span>3 core sciences</span><span>ICSE study support</span></div>
+      </div>
+      <div class="hero-stage"><canvas id="landing-scene" aria-label="Animated three-dimensional model preview"></canvas><span class="stage-label"><i></i> INTERACTIVE LEARNING SPACE</span><button id="motion-toggle" type="button" aria-pressed="false" aria-label="Pause decorative animation">Pause motion</button><div class="scan-line" aria-hidden="true"></div><span class="orbit-tag tag-one" aria-hidden="true">01 / EXPLORE</span><span class="orbit-tag tag-two" aria-hidden="true">02 / LOOK INSIDE</span><span class="orbit-tag tag-three" aria-hidden="true">03 / UNDERSTAND</span><div class="stage-card"><div><strong id="hero-model-title">Inside the human heart</strong><small>Rotate your perspective. Connect the ideas.</small></div><a href="/classroom?lesson=heart-anatomy" aria-label="Open heart lesson">↗</a></div></div>
+    </section>
+    <section class="discovery-path" aria-label="Your learning journey">
+      <a href="/dashboard?grade=8"><b>08</b><span>Start with the foundations<small>Cells, light, matter and our planet</small></span><em>Explore →</em></a>
+      <a href="/dashboard?grade=9"><b>09</b><span>Connect the concepts<small>Atoms, tissues, motion and maps</small></span><em>Explore →</em></a>
+      <a href="/dashboard?grade=10"><b>10</b><span>See the whole system<small>Organs, circuits and experiments</small></span><em>Explore →</em></a>
+    </section>
+    <section class="landing-subjects" id="subjects"><h2>Three sciences. One immersive classroom.</h2><div class="landing-subject-grid">
+      <a href="/dashboard?subject=Biology"><span>01</span><strong>Biology</strong><small>Explore the complete visual lesson library</small></a>
+      <a href="/chemistry-atlas"><span>02</span><strong>Chemistry · Matter Atlas</strong><small>Build molecules and animate reactions and ions</small></a>
+      <a href="/physics-atlas"><span>03</span><strong>Physics · Phenomena Atlas</strong><small>Change laws, build rays, circuits and graphs</small></a>
+    </div></section>
+    <section class="landing-launches flagship-launches" aria-label="Flagship learning tools"><a href="/chemistry-atlas#molecules"><strong>Molecule Builder ↗</strong><small>Assemble atoms and inspect bonding, shape and properties.</small></a><a href="/chemistry-atlas#reactions"><strong>Reaction Dynamics ↗</strong><small>Control collision frequency, temperature and concentration.</small></a><a href="/physics-atlas"><strong>Physics Phenomena Atlas ↗</strong><small>Turn formulas, vectors and graphs into moving explanations.</small></a><a href="/physics-atlas#fields"><strong>Field Laboratory ↗</strong><small>Reveal electric, magnetic and solenoid field direction.</small></a><a href="/periodic-table"><strong>Periodic Explorer ↗</strong><small>Explore 118 elements, properties, trends and 3D atoms.</small></a></section>
+  </main>
+  <footer class="landing-bottom">Interactive 3D on your screen · AR and VR on supported devices · Classes 8–10 visual learning</footer>
+  <script type="module" src="{{ url_for('static', filename='landing.js') }}"></script>
+</body></html>

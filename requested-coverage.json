@@ -1,0 +1,386 @@
+[
+  {
+    "lesson": "cell-comparison",
+    "grade": 8,
+    "subject": "Biology",
+    "topic": "Plant and animal cells: first look"
+  },
+  {
+    "lesson": "male-reproduction",
+    "grade": 8,
+    "subject": "Biology",
+    "topic": "Human male reproductive system"
+  },
+  {
+    "lesson": "female-reproduction",
+    "grade": 8,
+    "subject": "Biology",
+    "topic": "Human female reproductive system"
+  },
+  {
+    "lesson": "amoeba-fission",
+    "grade": 8,
+    "subject": "Biology",
+    "topic": "Amoeba: binary fission"
+  },
+  {
+    "lesson": "nitrogen-cycle",
+    "grade": 8,
+    "subject": "Biology",
+    "topic": "Nitrogen cycle"
+  },
+  {
+    "lesson": "plant-cell-detail",
+    "grade": 9,
+    "subject": "Biology",
+    "topic": "Inside a plant cell"
+  },
+  {
+    "lesson": "plant-tissues",
+    "grade": 9,
+    "subject": "Biology",
+    "topic": "Plant tissues: three support systems"
+  },
+  {
+    "lesson": "animal-tissues",
+    "grade": 9,
+    "subject": "Biology",
+    "topic": "Animal tissues: nerves and muscles"
+  },
+  {
+    "lesson": "water-cycle",
+    "grade": 9,
+    "subject": "Biology",
+    "topic": "Water cycle"
+  },
+  {
+    "lesson": "carbon-cycle",
+    "grade": 9,
+    "subject": "Biology",
+    "topic": "Carbon cycle"
+  },
+  {
+    "lesson": "digestive-system",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Human digestive system"
+  },
+  {
+    "lesson": "reflex-arc",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Reflex arc: a rapid response"
+  },
+  {
+    "lesson": "reflection-laws",
+    "grade": 8,
+    "subject": "Physics",
+    "topic": "Laws of reflection"
+  },
+  {
+    "lesson": "candle-flame",
+    "grade": 8,
+    "subject": "Physics",
+    "topic": "Inside a candle flame"
+  },
+  {
+    "lesson": "motion-graphs",
+    "grade": 9,
+    "subject": "Physics",
+    "topic": "Distance–time and velocity–time graphs"
+  },
+  {
+    "lesson": "spherical-mirrors",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Concave and convex mirror rays"
+  },
+  {
+    "lesson": "electric-generator",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Electric generator"
+  },
+  {
+    "lesson": "copper-electroplating",
+    "grade": 8,
+    "subject": "Chemistry",
+    "topic": "Copper electroplating"
+  },
+  {
+    "lesson": "coal-distillation",
+    "grade": 8,
+    "subject": "Chemistry",
+    "topic": "Destructive distillation of coal"
+  },
+  {
+    "lesson": "sublimation",
+    "grade": 9,
+    "subject": "Chemistry",
+    "topic": "Separation by sublimation"
+  },
+  {
+    "lesson": "chromatography",
+    "grade": 9,
+    "subject": "Chemistry",
+    "topic": "Paper chromatography"
+  },
+  {
+    "lesson": "particle-states",
+    "grade": 9,
+    "subject": "Chemistry",
+    "topic": "Particles in solids, liquids and gases"
+  },
+  {
+    "lesson": "steam-metal",
+    "grade": 10,
+    "subject": "Chemistry",
+    "topic": "Action of steam on hot iron"
+  },
+  {
+    "lesson": "soap-micelle",
+    "grade": 10,
+    "subject": "Chemistry",
+    "topic": "Soap: formation of a micelle"
+  },
+  {
+    "lesson": "ph-scale",
+    "grade": 10,
+    "subject": "Chemistry",
+    "topic": "pH scale and indicator colours"
+  },
+  {
+    "lesson": "quadrilaterals",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Types of quadrilaterals"
+  },
+  {
+    "lesson": "pie-chart",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Pie charts: parts of a whole"
+  },
+  {
+    "lesson": "prisms-pyramids",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Prisms and pyramids"
+  },
+  {
+    "lesson": "triangle-congruence",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Triangle congruence: SSS, SAS, ASA, RHS"
+  },
+  {
+    "lesson": "circle-angles",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Angles subtended by an arc"
+  },
+  {
+    "lesson": "histogram-polygon",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Histogram and frequency polygon"
+  },
+  {
+    "lesson": "ogive",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Cumulative frequency curves"
+  },
+  {
+    "lesson": "farming-types",
+    "grade": 8,
+    "subject": "Geography",
+    "topic": "Types of farming"
+  },
+  {
+    "lesson": "india-physical",
+    "grade": 9,
+    "subject": "Geography",
+    "topic": "Physical regions of India"
+  },
+  {
+    "lesson": "indian-monsoon",
+    "grade": 9,
+    "subject": "Geography",
+    "topic": "Indian monsoon: seasonal winds"
+  },
+  {
+    "lesson": "india-soils",
+    "grade": 10,
+    "subject": "Geography",
+    "topic": "India: major soil regions"
+  },
+  {
+    "lesson": "india-crops",
+    "grade": 10,
+    "subject": "Geography",
+    "topic": "India: rice and wheat regions"
+  },
+  {
+    "lesson": "india-minerals",
+    "grade": 10,
+    "subject": "Geography",
+    "topic": "India: iron ore and coal locations"
+  },
+  {
+    "lesson": "india-transport",
+    "grade": 10,
+    "subject": "Geography",
+    "topic": "India: major seaports and airports"
+  },
+  {
+    "lesson": "cell-structure",
+    "grade": 9,
+    "subject": "Biology",
+    "topic": "Inside an animal cell"
+  },
+  {
+    "lesson": "soil-profile",
+    "grade": 8,
+    "subject": "Geography",
+    "topic": "Soil profile: layers below our feet"
+  },
+  {
+    "lesson": "trig-height",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Angles of elevation and depression"
+  },
+  {
+    "lesson": "optics-basics",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Converging and diverging lens rays"
+  },
+  {
+    "lesson": "distillation-lab",
+    "grade": 9,
+    "subject": "Chemistry",
+    "topic": "Fractional distillation"
+  },
+  {
+    "lesson": "electric-circuits",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Series and parallel circuits"
+  },
+  {
+    "lesson": "magnetism",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Bar magnet and solenoid fields"
+  },
+  {
+    "lesson": "mensuration-solids",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Combined solids: cylinder, cone and hemisphere"
+  },
+  {
+    "lesson": "atomic-structure",
+    "grade": 9,
+    "subject": "Chemistry",
+    "topic": "Bohr shell models: first 18 elements"
+  },
+  {
+    "lesson": "human-eye",
+    "grade": 8,
+    "subject": "Physics",
+    "topic": "The human eye"
+  },
+  {
+    "lesson": "lung-anatomy",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Lungs and gas exchange"
+  },
+  {
+    "lesson": "flower",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Bisexual flower and pollination"
+  },
+  {
+    "lesson": "earth-layers",
+    "grade": 8,
+    "subject": "Geography",
+    "topic": "Inside planet Earth"
+  },
+  {
+    "lesson": "heart-anatomy",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "heart-anatomy"
+  },
+  {
+    "lesson": "brain-anatomy",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "The human brain"
+  },
+  {
+    "lesson": "nephron",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Kidney nephron and filtration"
+  },
+  {
+    "lesson": "neuron",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Neuron and nerve impulses"
+  },
+  {
+    "lesson": "leaf-section",
+    "grade": 10,
+    "subject": "Biology",
+    "topic": "Inside a leaf"
+  },
+  {
+    "lesson": "wave-lab",
+    "grade": 9,
+    "subject": "Physics",
+    "topic": "Longitudinal sound waves"
+  },
+  {
+    "lesson": "prism-dispersion",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Prism and colour dispersion"
+  },
+  {
+    "lesson": "electrolysis",
+    "grade": 10,
+    "subject": "Chemistry",
+    "topic": "Electrolysis of water"
+  },
+  {
+    "lesson": "electric-motor",
+    "grade": 10,
+    "subject": "Physics",
+    "topic": "Electric motor in motion"
+  },
+  {
+    "lesson": "coordinate-space",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Cartesian coordinates in a plane"
+  },
+  {
+    "lesson": "circle-tangent",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Circle, radius and tangent"
+  },
+  {
+    "lesson": "river-basin",
+    "grade": 9,
+    "subject": "Geography",
+    "topic": "River drainage basin"
+  }
+]
